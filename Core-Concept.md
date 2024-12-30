@@ -1,4 +1,4 @@
-## Core Concept  
+## High level  
 A cyberpunk themed text-based adventure game that runs in the terminal. 
 
 ## Game world setting  
